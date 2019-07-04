@@ -21,4 +21,8 @@
 
 ### 简单Store
 
+* 外部通过Store构造方法将state传给Store
+* 外部通过subscribe方法将listener传给Store的listeners数组
+* 外部触发dispatch的时候,会遍历执行listeners中的listener函数
+
 ![image](http://www.plantuml.com/plantuml/svg/SoWkIImgAStDuIh9BCb9LGWkoIzAVJPdpOjTgv-kc_UyRyEJNMtHG3KbgVh5fKd5oKMPIQdwAPd51OaboHcnNCavYSN544tLN0eAkc2L84PEPd59NcfUQb4nbwtjq_KxdowPzgnlwTF-nRQsG6djzDIIO91I3Ksh5_kdF9qz3wPH6sOBM6hTefSpMdMUzcu66GSsJQ-Wj3X30yRL1Ec0kGQeuMd_nASxca4QqlAB562gz8fAypGqWUvuDg_bPSE2f-rxdqtT0747sEKQcNcP4ETeSjLoEQJcfG330m00)
