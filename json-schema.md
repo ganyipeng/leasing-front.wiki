@@ -30,3 +30,11 @@
 ### redux学习
 
 * 实现redux网址:https://github.com/brickspert/blog/issues/22
+
+### jsonforms学习
+
+* jsonforms 目前leasing项目选型是跑在 react 上的
+* jsonforms 又依赖于 Redux
+* jsonforms 的data/schema/uischema 都是 json 格式
+
+![image](http://www.plantuml.com/plantuml/png/LOzB3W8X343td88r2yymRbpCGfFX11Lgn8JMb4xYyUL3ZBCgxxtGf4jH4Cs9OeQtSNP326gSiwk_NUjqDeB2wLMOEfNmnFp7UpeQs-Q39PUUpq4JqtZ_oePn3oXThbLUclGAYcr1gv_UWc1rNbbmCETx8fpVnz89Pa6Ayuel)
