@@ -12,4 +12,7 @@
 
 ### 发布订阅模式
 
+* Subscriber 等价于 listener 函数
+* 每次发布都会将 所有 listener 函数执行 run()
+
 ![image](http://www.plantuml.com/plantuml/svg/SoWkIImgAStDuIh9BCb9LNYnRj7B6QtwJ_idFjtH_6p5mgTx-hcISnABYnM2IvEAauioarAB3Akv51IIyrDI5P9oyfEpkMenL1WHL65CK8K93XK1fKavcSKPgKKWUI2h93KljQWuEXR8Au18QMW25NF1rIdebXResY6xtwgeD4z34rb5KMPwHWcA8YDCHIdvvNaeQemnrUIafg6QOm9LmvMMdry2L54Cbtc-jlF9xkrFTlLL8tnPg_EqTpDSucdxtcTJDyJaFLlV_spDGaYSl6pU-sJFh1VBbm6vB_RFVB9hDaGLKFnPv_8N2tiWrZcavgK0OnK0)
