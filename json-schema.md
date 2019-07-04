@@ -37,4 +37,4 @@
 * jsonforms 又依赖于 Redux
 * jsonforms 的data/schema/uischema 都是 json 格式
 
-![image](http://www.plantuml.com/plantuml/png/LOzB3W8X343td88r2yymRbpCGfFX11Lgn8JMb4xYyUL3ZBCgxxtGf4jH4Cs9OeQtSNP326gSiwk_NUjqDeB2wLMOEfNmnFp7UpeQs-Q39PUUpq4JqtZ_oePn3oXThbLUclGAYcr1gv_UWc1rNbbmCETx8fpVnz89Pa6Ayuel)
+![image](http://www.plantuml.com/plantuml/svg/LOzB3W8X343td88r2yymRbpCGfFX11Lgn8JMb4xYyUL3ZBCgxxtGf4jH4Cs9OeQtSNP326gSiwk_NUjqDeB2wLMOEfNmnFp7UpeQs-Q39PUUpq4JqtZ_oePn3oXThbLUclGAYcr1gv_UWc1rNbbmCETx8fpVnz89Pa6Ayuel)
