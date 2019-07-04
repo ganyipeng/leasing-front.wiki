@@ -7,4 +7,4 @@
 * json schema 好像是本次leasing项目的一个前端最基本的一个知识点之一
 * json schema 和 json data 的关系好比是 table metadata 和 table data 的关系
 
-![image](http://www.plantuml.com/plantuml/svg/SoWkIImgAStDuShCAqajIajCJbN8AixFUx6yvKLFSpMN0eItVksppLE1OayxPdBLSYNd91ONAoY1P1IAapDISnELm2eHV3mQKX9B8CgVhrdsT4875kEvK4nMqDMrGzQgOANmVDUoPtFdwpzRiF3bgXvqrQK5kZKe6goUpLZ_l7FditLTpsUrm8Mva8tKAotG0sb2-5o9oo4rBmKOBW00)
+![image](http://www.plantuml.com/plantuml/svg/SoWkIImgAStDuShCAqajIajCJbN8AixFUx6yvKLFSpMN0eItVksppLE1OayxPdBLSYNd91ONAoY1P1HI4aiIbK3gdgzPzdH21m7LnSaPgRaGzKXyF1hIyejoY-7gmJozp7oW8Yuk51CLT4iBT6lia1rbzMp1mfUhUlIVxrhsREvyBYGP1RtI0ZsGOeHFbRYGx8ERXc855vT3QbuAAAW0)
