@@ -1,0 +1,3 @@
+## 学习json schema
+
+![image](http://www.plantuml.com/plantuml/svg/SoWkIImgAStDuShCAqajIajCJbN8AixFUx6yvKLFSpMN0eItVksppLE1OayxPdBLSYNd91ONAoY1P1IAapDISnELm2eHV3mQKX9B4fMuk51qA-ZQ8SigM2aytxNisTpv-iyMB7ovgWTTSMc1RWrG0yAT81qWtjErqv-lMVPanoOkk6b4gdT8pKi1XW80)
