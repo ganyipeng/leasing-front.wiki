@@ -5,6 +5,6 @@
 
 ### What is json schema?
 * json schema 好像本次leasing项目的一个前端最基本的一个知识点
-* json schema 和 json data 的关系好比是 table definition 和 table data 的关系
+* json schema 和 json data 的关系好比是 table metadata 和 table data 的关系
 
 ![image](http://www.plantuml.com/plantuml/svg/SoWkIImgAStDuShCAqajIajCJbN8AixFUx6yvKLFSpMN0eItVksppLE1OayxPdBLSYNd91ONAoY1P1IAapDISnELm2eHV3mQKX9B4fMuk51qA-ZQ8SigM2aytxNisTpv-iyMB7ovgWTTSMc1RWrG0yAT81qWtjErqv-lMVPanoOkk6b4gdT8pKi1XW80)
