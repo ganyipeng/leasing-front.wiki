@@ -33,7 +33,7 @@
 
 ### jsonforms学习
 
-* jsonforms 目前leasing项目选型是跑在 react 上的
+* jsonforms 目前 leasing 项目选型是跑在 react 上的
 * jsonforms 又依赖于 Redux
 * jsonforms 的data/schema/uischema 都是 json 格式
 
